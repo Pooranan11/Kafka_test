@@ -2,7 +2,7 @@ import csv
 import json
 from kafka import KafkaProducer
 
-KAFKA_BROKER = "localhost:9092"
+KAFKA_BROKER = "kafka:9092"
 TOPIC = "customers-raw"
 CSV_FILE = "customers.csv"
 
